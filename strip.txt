@@ -1,0 +1,5 @@
+Normalization Z_0, g(0) 5.42981360571 0.76999578217
+Grid 64 local and half-speed finite-strip integrals 2.019004165 5.697729166 ratio 2.822049
+Grid 128 local and half-speed finite-strip integrals 2.009310931 5.679100296 ratio 2.826392
+Grid 224 local and half-speed finite-strip integrals 2.007824218 5.674920432 ratio 2.826403
+Full-strip ratio from translation 2.828427

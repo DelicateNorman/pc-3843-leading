@@ -1,0 +1,4 @@
+Endpoint powers and limiting objective verified
+Planar half-covariance, radial weight and drift checked on both sheets
+Folded angular signs and barrier verified, reversed signs rejected
+k=0 normalization checked independently, c_0=4e
